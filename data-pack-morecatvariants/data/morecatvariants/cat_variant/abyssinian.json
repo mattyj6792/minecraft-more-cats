@@ -1,0 +1,9 @@
+{
+  "asset_id": "morecatvariants:entity/cat/abyssinian",
+  "baby_asset_id": "morecatvariants:entity/cat/abyssinian_baby",
+  "spawn_conditions": [
+    {
+      "priority": 0
+    }
+  ]
+}

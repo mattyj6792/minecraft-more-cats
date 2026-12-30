@@ -1,0 +1,10 @@
+More cats for Minecraft Java 26.4.1
+
+moremobvariants: gray tabby, Doug, Handsome, tortoiseshell and Anita Hart, by nyuppo, from More Mob Variants
+(https://github.com/nyuppo/MobVariants). Its repository is CC0 1.0; its CurseForge page says GPLv3.
+morecatvariants: abyssinian, somali and sphynx, by mahmudindev, from More Cat Variants
+(https://modrinth.com/datapack/morecatvariants). All rights reserved by its author, who allows use in servers,
+modpacks and similar, and does not allow it to be sold, relicensed or put behind a paywall.
+
+Changed here: turned into data packs for 26.4.1, and kitten textures added, made from the adult ones.
+Not affiliated with or endorsed by either author.

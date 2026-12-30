@@ -1,0 +1,9 @@
+{
+  "asset_id": "morecatvariants:entity/cat/somali",
+  "baby_asset_id": "morecatvariants:entity/cat/somali_baby",
+  "spawn_conditions": [
+    {
+      "priority": 0
+    }
+  ]
+}
