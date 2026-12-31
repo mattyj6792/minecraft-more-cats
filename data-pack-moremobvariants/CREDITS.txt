@@ -6,5 +6,7 @@ morecatvariants: abyssinian, somali and sphynx, by mahmudindev, from More Cat Va
 (https://modrinth.com/datapack/morecatvariants). All rights reserved by its author, who allows use in servers,
 modpacks and similar, and does not allow it to be sold, relicensed or put behind a paywall.
 
+ourcats: Kairi, drawn for this pack from photos of the real cat.
+
 Changed here: turned into data packs for 26.4.1, and kitten textures added, made from the adult ones.
 Not affiliated with or endorsed by either author.

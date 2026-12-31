@@ -1,0 +1,9 @@
+{
+  "asset_id": "ourcats:entity/cat/kairi",
+  "baby_asset_id": "ourcats:entity/cat/kairi_baby",
+  "spawn_conditions": [
+    {
+      "priority": 0
+    }
+  ]
+}
